@@ -6,6 +6,8 @@ repo_url: https://github.com/agent-axiom/agent-arch
 edit_uri: edit/main/docs/
 docs_dir: docs
 site_dir: site
+hooks:
+  - hooks/book_entry.py
 exclude_docs: |
   book-backlog.md
   book-identity-memo.md
@@ -63,8 +65,10 @@ plugins:
       languages:
         - locale: ru
           name: Русский
+          # Keep unsuffixed manuscript files and Russian chapter URLs in the default build.
           default: true
           build: true
+          link: /ru/
           site_name: Архитектура безопасных ИИ-агентов
           site_description: Современная книга по архитектуре, безопасности, наблюдаемости и управлению ИИ-агентами.
           nav_translations:
